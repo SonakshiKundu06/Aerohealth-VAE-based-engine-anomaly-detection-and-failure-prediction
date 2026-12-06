@@ -1,0 +1,40 @@
+{
+  "anomaly_detection": {
+    "threshold": 0.9244745955747007,
+    "degraded_label": "RUL <= 100",
+    "n_samples": 3852,
+    "n_degraded": 2020,
+    "precision": 0.9723032069970845,
+    "recall": 0.3301980198019802,
+    "f1": 0.49297856614929786,
+    "roc_auc": 0.7307006355657399,
+    "pr_auc": 0.8012366199504839,
+    "false_positive_rate_on_healthy": 0.01037117903930131,
+    "recall_RUL_le_50": 0.6137254901960785,
+    "roc_auc_RUL_le_50": 0.8888002658690596,
+    "recall_RUL_le_25": 0.9211538461538461,
+    "roc_auc_RUL_le_25": 0.974284329116262,
+    "epochs_trained": 117,
+    "best_val_loss": 4.741921424865723
+  },
+  "rul_prediction": {
+    "target": "RUL capped at 125 cycles",
+    "validation_engines_all_cycles": {
+      "MAE": 9.936965247219659,
+      "RMSE": 14.85888963958702,
+      "NASA_score": 20639.770858654814
+    },
+    "official_test_last_cycle": {
+      "MAE": 12.777176144123077,
+      "RMSE": 17.89842470680724,
+      "NASA_score": 642.6016747598499
+    },
+    "risk_band_accuracy_test": 0.82,
+    "baseline_mean_predictor_test": {
+      "MAE": 34.83906132665832,
+      "RMSE": 42.13012264470895
+    },
+    "best_iteration": 430,
+    "n_features": 39
+  }
+}

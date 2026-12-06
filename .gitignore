@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+# raw data can be re-downloaded (see data/README.md); the app only needs data/processed + models
+data/raw/*.txt
